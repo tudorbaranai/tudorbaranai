@@ -11,10 +11,17 @@ We built **The Guardian**, a wearable fall-detection and vital-monitoring system
 
 [View the public project repository](https://github.com/tudorbaranai/guardian-fall-companion)
 
+**3rd place — 25H@USV 2026**  
+With **Team Sudo** at the 25-hour competition of USV Suceava, themed on accessible AI for Romanian cultural heritage.
+
+We built **Dot by Dot**, a mecanum robot car that draws Bucovina folk motifs as dots on a whiteboard, driven from a 3D village in the browser with Romanian narration for blind players. I built the car with a teammate, calibrated the drawing, rebuilt the ESP32 Wi-Fi bridge and added the voice narration.
+
+[View the public project repository](https://github.com/tudorbaranai/dot-by-dot)
+
 ## Competitions
 
 - **HARD & SOFT** — Competed in 2025 and 2026; first place in 2026 with Team Sudo.
-- **25h** — Participated in a 25-hour university competition. Our challenge was to address a climate problem.
+- **25H@USV** — Competed in 2024 and 2026; third place in 2026 with Team Sudo. In 2024 our challenge was a climate problem.
 
 <details>
 <summary>More</summary>
