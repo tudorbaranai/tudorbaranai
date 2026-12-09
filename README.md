@@ -14,7 +14,7 @@ We built **The Guardian**, a wearable fall-detection and vital-monitoring system
 **3rd place — 25H@USV 2026**  
 With **Team Sudo** at the 25-hour competition of USV Suceava, themed on accessible AI for Romanian cultural heritage.
 
-We built **Dot by Dot**, a mecanum robot car that draws Bucovina folk motifs as dots on a whiteboard, driven from a 3D village in the browser with Romanian narration for blind players. I built the car with a teammate, calibrated the drawing, rebuilt the ESP32 Wi-Fi bridge and added the voice narration.
+We built **Dot by Dot**, a mecanum robot car that draws Bucovina folk motifs as dots on a whiteboard, driven from a 3D village in the browser with Romanian narration for blind players. I built the ESP32 Wi-Fi bridge, added the voice narration, and updated the firmware and calibration until the drawings came out precise.
 
 [View the public project repository](https://github.com/tudorbaranai/dot-by-dot)
 
