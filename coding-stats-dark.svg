@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="471" height="106" viewBox="0 0 471 106">
+<style>text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "DejaVu Sans Mono", monospace; font-size: 14px; fill: #f0f6fc; white-space: pre; }</style>
+<g xml:space="preserve">
+<text x="12" y="26">Morning    29 commits  ██▋░░░░░░░░░░░░░░░░░░   12.7%</text>
+<text x="12" y="48">Daytime    51 commits  ████▋░░░░░░░░░░░░░░░░   22.3%</text>
+<text x="12" y="70">Evening    56 commits  █████▏░░░░░░░░░░░░░░░   24.5%</text>
+<text x="12" y="92">Night      93 commits  ████████▌░░░░░░░░░░░░   40.6%</text>
+</g>
+</svg>
